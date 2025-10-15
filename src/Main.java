@@ -8,5 +8,11 @@ public class Main {
         System.out.println(book1);
         System.out.println();
         System.out.println(book2);
+        if(book1.equals(book2)){
+            System.out.println("\nЭто одна и та же книга!");
+        }
+        else{
+            System.out.println("\nЭто разные книги, пупупу...");
+        }
     }
 }
