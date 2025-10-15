@@ -15,6 +15,20 @@ public class Author {
         return surname;
     }
 
+
+    @Override
+    public boolean equals(Object other) {
+        if (this.getClass() != other.getClass() || other == null)
+            return false;
+        Author otherAuthor = (Author) other;
+        return name.equals(otherAuthor.name) && surname.equals(otherAuthor.surname);
+    }
+
+    @Override
+    public int hashCode() {
+        return java.util.Objects.hash(name, surname);
+    }
+
     @Override
     public String toString() {
         return name + " " + surname;
